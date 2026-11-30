@@ -1,6 +1,4 @@
-
----
-
+***
 
 ## Reddit
 
@@ -8,13 +6,13 @@
 
 The good thing is, if you start thinking about this, you can intuitively answer these questions yourself.
 
-It might not be the easiest, because it requires you to think, but if you understand, you will understand how to create relationships. 
+It might not be the easiest, because it requires you to think, but if you understand, you will understand how to create relationships.
 
 The short answer:
 
 Ask yourself, from an evolutionary point of view: What's attractive?
 
-Is it desperation? Stress? Weakness? Having no opinion? Having no goal besides finding a relationship? 
+Is it desperation? Stress? Weakness? Having no opinion? Having no goal besides finding a relationship?
 
 Or is it competence, strength, self-reliance, being decisive, knowing what you want, having ambitions? Being generous? emotional stability? stability? humor?
 
@@ -22,7 +20,7 @@ Why are those things attractive? Because of how men and women are built biologic
 
 The long answer:
 
-Men are biologically built to quickly share their seed, while women are biologically built to having to carry a child for 9 months. 
+Men are biologically built to quickly share their seed, while women are biologically built to having to carry a child for 9 months.
 
 And as much as we wish to separate ourselves from our "stupid silly" biology, it has a psychological effect, even if you don't wish to bring up a child.
 
@@ -38,7 +36,7 @@ But that's not necessarily bad. Because if you are able to differentiate yoursel
 
 So first become who you are - by developing your potential. Finding your own style, finding what you want to do with your life, finding your wisdom and strength. Then you're able to find where you belong.
 
-Why are woman and man built like this? Because evolution wants you to grow. It grows by testing your strength. Women take that task by testing you. And you are able to grow. 
+Why are woman and man built like this? Because evolution wants you to grow. It grows by testing your strength. Women take that task by testing you. And you are able to grow.
 
 You don't have to become perfect. You don't need to become the "666" of male power (6-pack, 6-figure-salary, 6-foot tall). It's a proxy for the stakes of attractiveness (strength, capability, biological fitness).
 
@@ -48,9 +46,7 @@ What your emotional intelligence is lacking, you can even out with working out -
 
 Strengthen your strengths, but don't entirely neglect everything else.
 
-
 ### Optimierung
-
 
 That sounds exactly like me, some years ago! I still fall into that trap sometimes. All my life has been about freeing myself from negative emotions, negative environments and negative stuff. Finding purpose, making a business.. I know it all too well.
 
@@ -75,7 +71,6 @@ Let go of something every day.
 
 Tao Te King - verse 48
 
-
 Upvote
 3
 
@@ -88,8 +83,6 @@ Award
 Share
 
 58
-
-
 
 Upvote
 2
